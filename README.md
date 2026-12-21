@@ -24,11 +24,11 @@ These are development goals, not demonstrated capabilities. Vehicle detection al
 
 **CAD and concept development.** Current work covers CAD assembly and arm/gripper design using a downloaded reference quadruped platform. There is no physical AURA prototype yet.
 
-This repository currently contains project documentation and two reference quadruped renders. The updated arm/gripper assembly is being developed separately and is not included here. Navigation, speech interaction, the request app, and emergency integration have not been implemented or validated.
+This repository contains project documentation and two Autodesk Fusion screenshots of the current local CAD assembly, including the arm/gripper and proposed computing, sensing, and audio hardware. The CAD source files are not included here. Navigation, speech interaction, the request app, and emergency integration have not been implemented or validated.
 
 ## Computing and sensing plan
 
-The local reference CAD includes a Raspberry Pi 4 board model and a Pi camera model. Their presence represents component geometry, not working electronics or a validated AI system.
+The local reference CAD includes a Raspberry Pi 4 board model and a Pi camera model. The updated assembly adds provisional computer, sensor, microphone, and speaker envelopes and housings. These represent CAD packaging studies, not selected electronics or a validated AI system.
 
 The intended system still needs:
 
@@ -42,15 +42,23 @@ The intended system still needs:
 
 The conversation system should be separated from motion and stopping decisions. Internet-dependent conversation must not be required for the robot to stop.
 
-## Reference CAD renders
+## CAD assembly views
 
-The quadruped platform shown below is downloaded reference geometry used for design exploration; it is not an original quadruped design by the project author. The original source and redistribution permissions still need to be confirmed before publishing additional reference CAD files.
+### Integrated CAD assembly
 
-![Angled render of the reference quadruped platform](aura-side.jpg)
+![AURA campus escort robot CAD assembly with arm, gripper, front sensor pod and rear electronics enclosure](assets/aura-cad-assembly.png)
 
-![Top render of the reference quadruped platform](aura-top.jpg)
+Three-quarter view of AURA’s campus escort robot CAD study, showing the arm and gripper, front sensor pod, and proposed computing and audio enclosure. Assembly uses a reference quadruped platform; hardware and autonomous functions remain unvalidated.
 
-These images show the reference platform, not the updated arm/gripper assembly or a functioning campus escort robot.
+### Side profile & component layout
+
+![Side profile of AURA showing the arm configuration and proposed computing, sensing and audio modules](assets/aura-cad-side-profile.png)
+
+Side view showing the arm configuration and the arrangement of proposed computing, sensing, and audio modules on the reference quadruped platform. CAD design study; functional testing remains future work.
+
+### Design provenance
+
+The quadruped platform is downloaded reference geometry, not an original quadruped design by the project author. The screenshots document the arm/gripper and proposed electronics layout assembled around that reference. Original source and redistribution permissions still need to be confirmed before publishing reference CAD source files.
 
 ## Development priorities
 
