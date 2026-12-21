@@ -1,42 +1,64 @@
 # AURA
 
-**An accessible campus companion with safety features.**
+**Campus escort & conversational robotics**
 
-AURA is an independent robotics project by [Alyssia (Gabrielle) Gaston](https://alyssia-gaston.netlify.app/), a Computer Science student at the University of South Carolina. The current concept focuses on companionship and accessible navigation for students traveling between campus destinations.
+AURA is an independent robotics project by [Alyssia (Gabrielle) Gaston](https://alyssia-gaston.netlify.app/), a Computer Science student at the University of South Carolina. The concept is designed to accompany students between campus destinations and support polite, two-way AI voice conversation.
 
-## Current direction
+## Intended experience
 
-AURA is intended for disabled students, students who feel uncomfortable walking alone, and anyone who would prefer company on a campus journey. The goal is an approachable companion that can be requested through an app.
+A student requests an escort to a campus destination. AURA would travel alongside them at a suitable pace, account for accessibility needs, and offer conversation during the journey.
 
-### Planned features
+### Planned capabilities
 
-- On-demand requests with a selected campus destination.
-- Route selection that accounts for accessibility needs.
-- Movement adapted to the user's pace.
-- Friendly interaction during the journey.
-- Clearly disclosed recording, with defined privacy and retention controls.
-- A physical emergency contact button; campus police connectivity depends on an approved integration.
+- App-based requests with a selected campus destination.
+- Polite, two-way AI voice conversation, with the option to travel quietly.
+- Autonomous navigation and route selection informed by accessibility needs.
+- Detection of approaching vehicles, pedestrians, and obstacles.
+- Movement adapted to the student's pace.
+- Clear recording disclosures and defined privacy and retention controls.
+- A physical emergency contact button, subject to an approved campus integration.
 
-These are development goals, not verified operational capabilities. AURA cannot physically protect a user, and no university endorsement or campus deployment is claimed.
+These are development goals, not demonstrated capabilities. Vehicle detection alone would not establish safe road-crossing behavior. No university endorsement, deployment, or physical protection capability is claimed.
 
-## Repository status
+## Current status
 
-**Concept and design documentation.** This public repository currently contains this README and two CAD renders from an earlier design. It does not yet provide campus-navigation software, an app, a working emergency integration, or a demonstrated physical campus companion.
+**CAD and concept development.** Current work covers CAD assembly and arm/gripper design using a downloaded reference quadruped platform. There is no physical AURA prototype yet.
 
-## Earlier design exploration
+This repository currently contains project documentation and two reference quadruped renders. The updated arm/gripper assembly is being developed separately and is not included here. Navigation, speech interaction, the request app, and emergency integration have not been implemented or validated.
 
-The original A.U.R.A. concept—Autonomous Utility and Relief Assistant—explored a quadruped disaster search-and-rescue robot with a modular chassis and articulated legs. The following SolidWorks renders document that earlier direction and are retained as design history. They do not depict the current campus-companion design.
+## Computing and sensing plan
 
-![Angled CAD render of AURA's earlier quadruped design](aura-side.jpg)
+The local reference CAD includes a Raspberry Pi 4 board model and a Pi camera model. Their presence represents component geometry, not working electronics or a validated AI system.
 
-![Top CAD render of AURA's earlier quadruped design](aura-top.jpg)
+The intended system still needs:
+
+| Function | Hardware and integration to define |
+| --- | --- |
+| Onboard computing | Compute board selection, mounting, cooling, and power budget |
+| Conversation | Microphones, speaker, speech recognition, dialogue software, and speech output |
+| Navigation and awareness | Camera coverage, additional distance/obstacle sensing, localization, and vehicle/pedestrian detection |
+| Motion control | Motor controllers, feedback, and independent stop behavior |
+| Power and connectivity | Battery, power distribution, wiring, and wireless communications |
+
+The conversation system should be separated from motion and stopping decisions. Internet-dependent conversation must not be required for the robot to stop.
+
+## Reference CAD renders
+
+The quadruped platform shown below is downloaded reference geometry used for design exploration; it is not an original quadruped design by the project author. The original source and redistribution permissions still need to be confirmed before publishing additional reference CAD files.
+
+![Angled render of the reference quadruped platform](aura-side.jpg)
+
+![Top render of the reference quadruped platform](aura-top.jpg)
+
+These images show the reference platform, not the updated arm/gripper assembly or a functioning campus escort robot.
 
 ## Development priorities
 
-- Document the updated companion design and architecture.
-- Prototype and evaluate navigation and accessible route selection in simulation.
-- Build and test the app request flow.
-- Define recording, consent, and emergency communication behavior.
-- Publish demonstrations and test results as functionality becomes available.
+- Define the electronics layout and sensor coverage without obstructing the arm or legs.
+- Select computing, audio, sensing, and power hardware against measured requirements.
+- Prototype speech interaction separately from robot motion.
+- Evaluate navigation, obstacle detection, and stopping in simulation and controlled tests.
+- Define consent, recording, and emergency communication behavior.
+- Publish reproducible demonstrations and test results as functionality becomes available.
 
 [Portfolio](https://alyssia-gaston.netlify.app/) · [GitHub](https://github.com/alyssig)
