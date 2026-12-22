@@ -8,7 +8,9 @@ AURA is an independent robotics project by [Alyssia (Gabrielle) Gaston](https://
 
 [View AURA — Campus Escort Robotics: Project Overview (PDF)](https://alyssia-gaston.netlify.app/assets/aura-project-overview.pdf)
 
-An 11-slide overview of the CAD assembly, proposed hardware and software architecture, interaction design, and development plan.
+A 12-slide overview of the CAD assembly, proposed hardware and software architecture, interaction design, and development plan. The supporting concept animation illustrates planned behavior.
+
+[Download the PowerPoint with embedded concept animation](https://alyssia-gaston.netlify.app/assets/aura-project-overview.pptx)
 
 ## Intended experience
 
