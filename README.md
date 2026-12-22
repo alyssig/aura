@@ -4,6 +4,12 @@
 
 AURA is an independent robotics project by [Alyssia (Gabrielle) Gaston](https://alyssia-gaston.netlify.app/), a Computer Science student at the University of South Carolina. The concept is designed to accompany students between campus destinations and support polite, two-way AI voice conversation.
 
+## Project presentation
+
+[View AURA — Campus Escort Robotics: Project Overview (PDF)](https://alyssia-gaston.netlify.app/assets/aura-project-overview.pdf)
+
+An 11-slide overview of the CAD assembly, proposed hardware and software architecture, interaction design, and development plan.
+
 ## Intended experience
 
 A student requests an escort to a campus destination. AURA would travel alongside them at a suitable pace, account for accessibility needs, and offer conversation during the journey.
